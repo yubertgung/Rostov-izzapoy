@@ -63,6 +63,11 @@ button.btn{border:0;font:600 17px "Golos Text",system-ui,sans-serif;cursor:point
 details{border-bottom:1px solid var(--line);padding:18px 0}
 summary{cursor:pointer;font-weight:600;font-size:19px}
 details p{margin:12px 0 0;color:var(--muted)}
+.ph{border:2px dashed var(--green);border-radius:12px;opacity:1;min-height:0}
+.ph img{filter:brightness(.94)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,43,77,.5),rgba(10,43,77,0) 55%);opacity:0;pointer-events:none}
+.ph.has-photo::after{opacity:1}
+@media(max-width:800px){.ph{aspect-ratio:16/10;min-height:0}}
 </style>
 </head>
 <body>
