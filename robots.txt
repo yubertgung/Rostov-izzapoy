@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://anonim-narkolog-rostov.ru/sitemap.xml
